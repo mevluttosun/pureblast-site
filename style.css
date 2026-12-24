@@ -16,7 +16,7 @@ h3 { font-size: 17px; margin: 20px 0 4px; }
 p, li { margin: 0 0 12px; }
 ul { padding-left: 22px; }
 .date, .tagline { color: var(--muted); margin-bottom: 24px; }
-.summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 16px 20px; }
+.summary { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 16px 20px; margin-bottom: 20px; }
 .summary p:last-child { margin-bottom: 0; }
 .links { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 24px 0; }
 .links a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; text-decoration: none; color: var(--ink); font-weight: 600; }
